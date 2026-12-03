@@ -1,0 +1,8 @@
+# Nunca incluir ficheros con contraseñas reales en texto plano
+HCB_import_imap_cuentas.csv
+HCB_import_restantes_a_accounting.csv
+migracion_imap_pendientes_corregido.csv
+HCB_Usuarios_Pendientes.csv
+HCB_Credenciales_GSuite.xlsx
+*.env
+secrets/
